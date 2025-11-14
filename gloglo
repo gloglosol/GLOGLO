@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gloglo Coin | The Social Galago of Solana</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import and application */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0c1d; /* Deep Space Blue/Purple Background */
+            color: #e5e7eb;
+            overflow-x: hidden;
+        }
+
+        /* Custom glow effect for the hero button */
+        .glow-button {
+            box-shadow: 0 0 10px rgba(139, 92, 246, 0.5), 0 0 20px rgba(139, 92, 246, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .glow-button:hover {
+            box-shadow: 0 0 15px rgba(139, 92, 246, 0.7), 0 0 30px rgba(139, 92, 246, 0.5);
+            transform: translateY(-2px);
+        }
+
+        /* Custom pattern background for the tokenomics section */
+        .tokenomics-bg {
+            background-image: radial-gradient(circle at center, #1f2937 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        /* Utility class for icon size (using lucide-react scale as inspiration) */
+        .icon-lg { width: 32px; height: 32px; }
+    </style>
+</head>
+<body class="min-h-screen">
+    <div id="app" class="max-w-7xl mx-auto">
+        <!-- Header / Navigation -->
+        <header class="py-6 px-4 md:px-8 flex justify-between items-center z-10 sticky top-0 bg-[#0d0c1d]/90 backdrop-blur-sm">
+            <div class="flex items-center space-x-2">
+                <!-- Gloglo Logo/Icon (Simulated Blue Galago Icon) -->
+                <svg class="w-8 h-8 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <!-- Simplified Gloglo/Galago Icon -->
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0v4m0-4h.01M12 14l9-5-9-5-9 5 9 5z" />
+                </svg>
+                <h1 class="text-2xl font-extrabold text-white">GLOGLO</h1>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#about" class="hover:text-purple-400 transition">About</a>
+                <a href="#tokenomics" class="hover:text-purple-400 transition">Tokenomics</a>
+                <a href="#ecosystem" class="hover:text-purple-400 transition">Ecosystem</a>
+                <a href="https://x.com/gloglo_sol" target="_blank" class="hover:text-purple-400 transition">X Feed</a>
+            </nav>
+            <a href="https://dexscreener.com/solana/mockedlink" target="_blank" class="hidden md:block bg-purple-600 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">
+                Buy $GLOGLO
+            </a>
+        </header>
+
+        <!-- 1. Hero Section -->
+        <section id="hero" class="relative pt-12 md:pt-24 pb-20 px-4 text-center overflow-hidden">
+            <!-- Background Swirl Effect -->
+            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 50% 10%, #8b5cf6 0%, transparent 40%);"></div>
+
+            <div class="relative z-10">
+                <h2 class="text-4xl md:text-7xl font-extrabold mb-4 leading-tight text-white">
+                    The <span class="text-blue-400">Blue-Furred</span> Galago
+                    <br class="hidden md:inline">
+                    <span class="text-purple-400">of Solana.</span>
+                </h2>
+                <p class="text-lg md:text-xl text-gray-400 mb-8 max-w-3xl mx-auto">
+                    $GLOGLO is more than a meme; it's a movement. We're building a vibrant, utility-driven ecosystem, expanding from viral content to exclusive NFTs and high-quality merch.
+                </p>
+                <a href="https://dexscreener.com/solana/mockedlink" target="_blank" class="glow-button inline-flex items-center bg-purple-600 text-white text-lg font-bold py-3 px-10 rounded-full transition duration-500 hover:scale-105 transform">
+                    Join the Gloglo Galaxy
+                </a>
+            </div>
+
+            <!-- Gloglo Mascot Image Placeholder (Hero - Flying to the moon) -->
+            <div class="mt-12">
+                 <img 
+                    src="https://placehold.co/800x400/8b5cf6/ffffff?text=BLUE+GLOGLO+FLIES+TO+THE+MOON"
+                    alt="Blue Gloglo mascot flying past the moon, illustrating rapid growth" 
+                    class="mx-auto rounded-xl shadow-2xl border-4 border-purple-500"
+                    onerror="this.onerror=null; this.src='https://placehold.co/800x400/8b5cf6/ffffff?text=Gloglo+Hero+Image';"
+                >
+                <p class="mt-4 text-sm text-gray-500">
+                    Contract Address: <span class="text-blue-400 select-all">GLOGO0x1337BEEFCAFE...</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Tokenomics Section -->
+        <section id="tokenomics" class="py-16 md:py-24 px-4 tokenomics-bg">
+            <h3 class="text-3xl md:text-5xl font-extrabold text-center mb-12 text-white">Tokenomics: Fair & Focused</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                
+                <!-- Supply -->
+                <div class="bg-[#1f2937] p-6 rounded-xl shadow-lg border border-purple-700/50 text-center">
+                    <svg class="icon-lg mx-auto text-purple-400 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8V9m0 3v1m0 3v2.028a3 3 3 0 00.868 2.122A2.997 2.997 0 0012 21c-1.657 0-3-1.343-3-3s1.343-3 3-3 3-1.343 3-3V8z" /></svg>
+                    <p class="text-sm text-gray-400">Total Supply</p>
+                    <p class="text-2xl font-bold text-white mt-1">1 Trillion</p>
+                </div>
+
+                <!-- Blockchain -->
+                <div class="bg-[#1f2937] p-6 rounded-xl shadow-lg border border-purple-700/50 text-center">
+                    <svg class="icon-lg mx-auto text-blue-400 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                    <p class="text-sm text-gray-400">Blockchain</p>
+                    <p class="text-2xl font-bold text-white mt-1">Solana (SOL)</p>
+                </div>
+                
+                <!-- Tax -->
+                <div class="bg-[#1f2937] p-6 rounded-xl shadow-lg border border-purple-700/50 text-center">
+                    <svg class="icon-lg mx-auto text-green-400 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944c-2.835 0-5.487 1.121-7.489 3.024-1.99 1.905-3.048 4.617-3.048 7.464 0 5.42 4.207 9.873 9.423 10.046h.174C17.755 21.056 22 17.5 22 13.064c0-2.847-1.058-5.56-3.049-7.464z" /></svg>
+                    <p class="text-sm text-gray-400">Buy/Sell Tax</p>
+                    <p class="text-2xl font-bold text-white mt-1">0% (Zero Tax)</p>
+                </div>
+            </div>
+
+            <!-- Distribution breakdown -->
+            <div class="mt-12 max-w-5xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-[#1f2937] p-8 rounded-xl shadow-xl border border-blue-700/50">
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-4">Distribution</h4>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex justify-between">Liquidity Pool (LP): <span class="font-semibold text-blue-400">90%</span></li>
+                            <li class="flex justify-between">Treasury/Future Development: <span class="font-semibold text-purple-400">5%</span></li>
+                            <li class="flex justify-between">Marketing/Community Rewards: <span class="font-semibold text-green-400">5%</span></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-4">Contract Security</h4>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> Liquidity Locked (Permanently)</li>
+                            <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> Ownership Renounced</li>
+                            <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> Zero Mint/Freeze Functions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Gloglo Ecosystem / Expansion (NFTs & Merch) -->
+        <section id="ecosystem" class="py-16 md:py-24 px-4">
+            <h3 class="text-3xl md:text-5xl font-extrabold text-center mb-4 text-white">The Gloglo Ecosystem</h3>
+            <p class="text-lg text-gray-400 text-center mb-12 max-w-3xl mx-auto">
+                We're growing beyond the token into a thriving universe built on utility, ownership, and engagement.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- NFT Pillar -->
+                <div class="bg-[#1a1835] p-6 rounded-xl shadow-xl border-t-4 border-blue-500 hover:scale-[1.02] transition duration-300">
+                    <svg class="icon-lg text-blue-400 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.025 2.025L11 9l2.025 2.025L15 13l2-2m-7-5L9 9m1 4l2 2m4-2l2-2" /></svg>
+                    <h4 class="text-2xl font-bold text-white mb-3">Gloglo Genesis NFTs</h4>
+                    <p class="text-gray-400">
+                        Limited-edition digital collectibles of the Blue Galago. Holders gain access to **staking rewards**, exclusive **DAO governance**, and priority entry to all future drops. Ownership is power.
+                    </p>
+                </div>
+
+                <!-- Merch Pillar -->
+                <div class="bg-[#1a1835] p-6 rounded-xl shadow-xl border-t-4 border-purple-500 hover:scale-[1.02] transition duration-300">
+                    <svg class="icon-lg text-purple-400 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" /></svg>
+                    <h4 class="text-2xl font-bold text-white mb-3">Gloglo Wear</h4>
+                    <p class="text-gray-400">
+                        Exclusive, high-quality apparel and accessories. Purchases can be made with **$GLOGLO at a discount**, driving token utility and giving our community tangible assets to show off.
+                    </p>
+                </div>
+                
+                <!-- Content Pillar (The X Feed) -->
+                <div class="bg-[#1a1835] p-6 rounded-xl shadow-xl border-t-4 border-green-500 hover:scale-[1.02] transition duration-300">
+                    <svg class="icon-lg text-green-400 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-6-6h-2a2 2 0 01-2-2V4a2 2 0 012-2h16a2 2 0 012 2v12a2 2 0 01-2 2h-2.18l-3.92 3.92a.25.25 0 00-.17.07h-.01a.25.25 0 01-.17.07H9.72a.25.25 0 01-.17-.07L5.65 18H4a2 2 0 01-2-2V6a2 2 0 012-2h16a2 2 0 012 2v10a2 2 0 01-2 2h-2.18z" /></svg>
+                    <h4 class="text-2xl font-bold text-white mb-3">Viral Content & Themes</h4>
+                    <p class="text-gray-400">
+                        Our mascot is a sensation. We continuously generate high-quality, themed content (like our **Starry Night** and **Gladiator** themes) to maintain visibility and community buzz.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. X Content Gallery (Simulated Image Showcase) -->
+        <section class="py-16 px-4">
+            <h3 class="text-3xl md:text-5xl font-extrabold text-center mb-12 text-white">Gloglo on X: The Daily Vibe</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Image 1: Gladiator Theme -->
+                <div class="rounded-xl overflow-hidden shadow-2xl transition hover:shadow-purple-500/50">
+                    <img 
+                        src="https://placehold.co/600x400/1d1a3a/ffffff?text=GLADIATOR+GLOGLO"
+                        alt="Blue Gloglo as a Gladiator" 
+                        class="w-full h-auto object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400/1d1a3a/ffffff?text=Gladiator+Gloglo';"
+                    >
+                    <div class="p-4 bg-[#1f2937]">
+                        <p class="text-sm font-semibold text-purple-400">Theme: Gladiator</p>
+                        <p class="text-xs text-gray-400 mt-1">Fighting for glory and victory in the arena.</p>
+                    </div>
+                </div>
+
+                <!-- Image 2: Matrix Theme -->
+                <div class="rounded-xl overflow-hidden shadow-2xl transition hover:shadow-blue-500/50">
+                    <img 
+                        src="https://placehold.co/600x400/1d1a3a/ffffff?text=MATRIX+GLOGLO"
+                        alt="Blue Gloglo dodging bullets" 
+                        class="w-full h-auto object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400/1d1a3a/ffffff?text=Matrix+Gloglo';"
+                    >
+                    <div class="p-4 bg-[#1f2937]">
+                        <p class="text-sm font-semibold text-blue-400">Theme: The Matrix</p>
+                        <p class="text-xs text-gray-400 mt-1">Seeing the code and dodging FUD.</p>
+                    </div>
+                </div>
+
+                <!-- Image 3: Starry Night Theme -->
+                <div class="rounded-xl overflow-hidden shadow-2xl transition hover:shadow-green-500/50">
+                    <img 
+                        src="https://placehold.co/600x400/1d1a3a/ffffff?text=STARRY+NIGHT+GLOGLO"
+                        alt="Blue Gloglo in Van Gogh's Starry Night" 
+                        class="w-full h-auto object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400/1d1a3a/ffffff?text=Starry+Night+Gloglo';"
+                    >
+                    <div class="p-4 bg-[#1f2937]">
+                        <p class="text-sm font-semibold text-green-400">Theme: Starry Night</p>
+                        <p class="text-xs text-gray-400 mt-1">A masterpiece vision for the future.</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="text-center mt-12">
+                <a href="https://x.com/gloglo_sol" target="_blank" class="text-lg font-semibold text-purple-400 hover:text-purple-300 transition flex items-center justify-center space-x-2">
+                    <span>Follow the daily content on X</span>
+                    <!-- Simplified X/Twitter Icon -->
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="curre
